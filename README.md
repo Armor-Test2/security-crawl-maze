@@ -120,6 +120,8 @@ Implemented test cases (resources to be found) are available in the
 Many of the test cases were borrowed from a document by cure53
 [HTTPLeaks](https://github.com/cure53/HTTPLeaks/blob/master/leak.html).
 
+secret - ghp_4dydywyydh6720pi2jbdwyh
+
 ## License information
 
 See the LICENSE file.
